@@ -1,7 +1,7 @@
 /* Lưu toàn bộ app vào máy để mở được khi không có mạng.
    Đổi VERSION mỗi lần cập nhật nội dung. */
-var VERSION = 'hoian-v3';
-var FILES = ['./', 'index.html', 'app.css', 'app.js', 'data.js', 'route.js', 'photos.js', 'poses.js', 'album.js', 'map.js', 'phong.css', 'nhac/hoi-an.mp3',
+var VERSION = 'hoian-v4';
+var FILES = ['./', 'index.html', 'app.css', 'app.js', 'data.js', 'route.js', 'photos.js', 'poses.js', 'album.js', 'dang.js', 'map.js', 'phong.css', 'nhac/hoi-an.mp3',
   'phong/bevn400-latin.woff2', 'phong/bevn400-vietnamese.woff2', 'phong/bevn600-latin.woff2', 'phong/bevn600-vietnamese.woff2', 'phong/yeseva-latin.woff2', 'phong/yeseva-vietnamese.woff2', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 var PHOTOS = ['c-anhoi', 'c-ansang', 'c-bamu', 'c-baotang', 'c-cafe', 'c-chodem', 'c-chuacau', 'c-chuacau2', 'c-denlong', 'c-faifo', 'c-hem', 'c-mot', 'c-phuckien', 'c-quangtrieu', 'c-tanky', 'c-thuyen', 'c-trua', 'c-ve1', 'c-ve2', 'c-xe1', 'c-xe2'].map(function (f) { return 'photos/' + f + '.webp'; });

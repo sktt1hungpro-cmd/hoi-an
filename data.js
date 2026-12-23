@@ -8,7 +8,7 @@
    ============================================================ */
 window.TRIP = {
   ma: 'hoian', ten: 'Hội An', que: 'nhà',
-  title: 'Hội An cuối tuần', version: '0.3 (bản thử)',
+  title: 'Hội An cuối tuần', version: '0.4 (bản thử)',
   hero: 'chuacau2',
   firstDate: '2026-12-25', coDinh: 1,      // ngày đã chốt, app không hỏi nữa
   lead: 0, tail: 0,
