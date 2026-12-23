@@ -3,26 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#17100C">
 <meta name="robots" content="noindex">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Hội An">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="phong.css">
 <link rel="stylesheet" href="app.css">
 <title>Hội An</title>
 </head>
 <body>
-<div id="demo" class="demo" hidden><div class="page"><span>Đang xem thử</span><button data-a="demoOff">Thoát</button></div></div>
-<header><div class="page"><h1 id="title">Hội An</h1><button class="sos" data-a="sos" aria-label="SOS, gọi khẩn cấp">SOS</button></div></header>
-<main class="page" id="main"></main>
-<nav aria-label="Các mục"><div class="page" id="nav"></div></nav>
+<header><div class="page"><h1>Hội An</h1><button id="nhac" class="tron nhac" data-a="nhac"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg><i></i><i></i><i></i></button><button class="sos" data-a="sos" aria-label="SOS, gọi khẩn cấp">SOS</button></div></header>
+<main id="main"></main>
+<nav aria-label="Các mục"><div id="nav"></div></nav>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="stitle" hidden></div>
+<div class="phu0" id="lop" tabindex="-1" role="dialog" aria-modal="true" aria-label="Thắp đèn" hidden></div>
+<div class="phu0" id="bia" hidden><div><h2>Hội An</h2><p>Mỗi nơi bạn tới, một chiếc đèn lồng sáng lên.</p><button class="nut" data-a="vao">Thắp đèn, lên đường</button></div></div>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="data.js"></script>
 <script src="route.js"></script>
+<script src="map.js"></script>
 <script src="photos.js"></script>
+<script src="album.js"></script>
 <script src="poses.js"></script>
 <script src="app.js"></script>
 </body>
